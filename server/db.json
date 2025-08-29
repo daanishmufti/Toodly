@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": 1756467431211,
+      "username": "gg",
+      "email": "gg@gmail.com",
+      "password": "1234"
+    },
+    {
+      "id": 1756467562241,
+      "username": "khan",
+      "email": "1@gmail.com",
+      "password": "1234"
+    }
+  ],
+  "todos": []
+}
